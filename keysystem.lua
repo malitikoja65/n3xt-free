@@ -11,7 +11,7 @@ local JUNKIE_SERVICE = "free-n3xt"
 local JUNKIE_IDENTIFIER = "1109067"
 local JUNKIE_PROVIDER = "N3XT Free"
 local KEY_CREATE_URL = "https://n3xt-project.xyz/key-create"
-local DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1527027662273384559/V-WGVmsDWRFcjCPwALorj0QlN7cmJp1BSGWk2sumNaiDTAmf1t77UGJDwOVrROCaGUda"
+local DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1527646303121703103/lssXzqZ8oFUICB7RtifFHgLtChFvKfgvr_ST0BYYCnoQ6G21jK5WRIuRU1jRkV8pEMTj"
 
 local THEME = {
 	bg = Color3.fromRGB(9, 9, 14),
